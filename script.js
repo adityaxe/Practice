@@ -6,7 +6,6 @@
 
     var MODE_KEY = 'spbc-mode';
     var body = document.body;
-    var sweep = document.getElementById('modeSweep');
 
     /* ---------------------------------------------------------------
        Mode: 'hire' | 'candidate' | null
@@ -27,25 +26,17 @@
         try { return localStorage.getItem(MODE_KEY); } catch (e) { return null; }
     }
 
-    function fireSweep() {
-        if (!sweep) return;
-        sweep.classList.remove('is-firing');
-        void sweep.offsetWidth; // restart the animation
-        sweep.classList.add('is-firing');
-    }
-
-    function paint(mode, animate) {
+    function paint(mode) {
         if (mode === paintedMode) return;
         paintedMode = mode;
         if (mode) { body.setAttribute('data-mode', mode); }
         else { body.removeAttribute('data-mode'); }
-        if (animate) fireSweep();
     }
 
     function lock(mode) {
         lockedMode = (lockedMode === mode) ? null : mode;
         store(lockedMode);
-        paint(lockedMode, true);
+        paint(lockedMode);
     }
 
     // Restore: URL parameter wins over the stored preference
@@ -54,17 +45,17 @@
     else if (urlType === 'candidate') { lockedMode = 'candidate'; }
     else { lockedMode = readStored(); }
     if (lockedMode !== 'hire' && lockedMode !== 'candidate') { lockedMode = null; }
-    paint(lockedMode, false);
+    paint(lockedMode);
 
     // Hover / focus preview — the hero buttons, the duo panels and the nav switch
     var previewers = document.querySelectorAll('[data-mode-hover], .mode-switch__btn');
     Array.prototype.forEach.call(previewers, function (el) {
         var mode = el.getAttribute('data-mode-hover') || el.getAttribute('data-mode-set');
         if (!mode) return;
-        el.addEventListener('mouseenter', function () { paint(mode, true); });
-        el.addEventListener('focus', function () { paint(mode, true); });
-        el.addEventListener('mouseleave', function () { paint(lockedMode, true); });
-        el.addEventListener('blur', function () { paint(lockedMode, true); });
+        el.addEventListener('mouseenter', function () { paint(mode); });
+        el.addEventListener('focus', function () { paint(mode); });
+        el.addEventListener('mouseleave', function () { paint(lockedMode); });
+        el.addEventListener('blur', function () { paint(lockedMode); });
     });
 
     // Click to lock

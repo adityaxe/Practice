@@ -8,12 +8,11 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="mode-sweep" id="modeSweep" aria-hidden="true"></div>
 
     <nav class="nav" id="nav">
         <div class="wrap nav__inner">
             <a href="index.html" class="nav__logo" aria-label="SPBC Group home">
-                <img src="Assets/logo.png" alt="Synergy Plus Business Consulting Group">
+                <img src="Assets/logo-lockup.png" alt="Synergy Plus Business Consulting Group">
             </a>
             <ul class="nav__links" id="navLinks">
                 <li><a href="index.html" class="is-active">Home</a></li>
@@ -25,7 +24,6 @@
                 <button class="mode-switch__btn" data-mode-set="hire" type="button">I'm hiring</button>
                 <button class="mode-switch__btn" data-mode-set="candidate" type="button">I'm looking</button>
             </div>
-            <a href="contact.html" class="btn btn--ink nav__cta">Talk to us</a>
             <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
@@ -316,15 +314,16 @@
     </section>
 
     <!-- ============================ DUO ============================ -->
-    <section class="section">
+    <section class="section duo-section">
         <div class="wrap">
             <div class="section-head section-head--center reveal">
                 <span class="eyebrow eyebrow--plain">Two sides of the same desk</span>
                 <h2 class="display-lg">Which side of the table are you on?</h2>
-                <p class="lede" style="margin:0 auto;">Hover either panel — the whole site shifts to speak your language.</p>
+                <p class="lede" style="margin:0 auto;">Pick your side — we work both, and we work them differently.</p>
             </div>
 
             <div class="duo">
+                <span class="duo__or" aria-hidden="true">or</span>
                 <article class="duo__card duo__card--hire reveal" data-mode-hover="hire" data-mode-set="hire" tabindex="0">
                     <span class="duo__tag">For employers</span>
                     <h3>I need to hire</h3>
@@ -335,6 +334,10 @@
                         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Payroll, PF/ESI and statutory filing handled</li>
                         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Background verification as standard</li>
                     </ul>
+                    <div class="duo__meta">
+                        <div><b>7 days</b><span>Median to first shortlist</span></div>
+                        <div><b>100+</b><span>Corporate clients served</span></div>
+                    </div>
                     <a href="contact.html?type=employer" class="btn btn--solid">Brief us on a role
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
@@ -350,6 +353,10 @@
                         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Interview preparation before every round</li>
                         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Support through offer, notice and joining</li>
                     </ul>
+                    <div class="duo__meta">
+                        <div><b>&#8377;0</b><span>Cost to you, at every stage</span></div>
+                        <div><b>15+</b><span>Sectors actively hiring</span></div>
+                    </div>
                     <a href="contact.html?type=candidate" class="btn btn--solid">Send us your CV
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
@@ -615,7 +622,7 @@
         <div class="wrap">
             <div class="footer__top">
                 <div>
-                    <div class="footer__logo"><img src="Assets/logo.png" alt="Synergy Plus Business Consulting Group"></div>
+                    <div class="footer__logo"><img src="Assets/logo-white.png" alt="Synergy Plus Business Consulting Group"></div>
                     <p>Recruitment, HR operations, corporate services and management consulting for businesses across India's industrial corridor and beyond.</p>
                     <div class="footer__social" style="margin-top:22px;">
                         <a href="mailto:mdvanjani@udyogservice.in" aria-label="Email">
