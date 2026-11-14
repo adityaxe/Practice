@@ -172,8 +172,13 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.0
 }
 .nav.is-stuck { border-bottom-color: var(--line); height: 66px; }
 .nav__inner { display: flex; align-items: center; gap: 28px; width: 100%; }
-.nav__logo img { height: 48px; width: auto; display: block; transition: height .3s var(--ease); }
+.nav__logo { display: inline-grid; align-items: center; }
+.nav__logo img { grid-area: 1 / 1; height: 48px; width: auto; display: block; transition: height .3s var(--ease), opacity .5s var(--ease); }
 .nav.is-stuck .nav__logo img { height: 42px; }
+.nav__logo-img--orange { opacity: 0; pointer-events: none; }
+.nav__logo-img--blue { opacity: 1; }
+body[data-mode="candidate"] .nav__logo-img--orange { opacity: 1; pointer-events: auto; }
+body[data-mode="candidate"] .nav__logo-img--blue { opacity: 0; pointer-events: none; }
 .nav__links { display: flex; gap: 4px; margin-left: auto; }
 .nav__links a {
     padding: 9px 15px; border-radius: 7px; font-size: .92rem; font-weight: 500; color: var(--ink-2);
