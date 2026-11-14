@@ -113,11 +113,11 @@ Adding a new mode-aware element: give it `.swap` with the three children, or use
 
 - **Forms do nothing.** `contact.html` has no backend — submissions are discarded.
   Needs a form service (Formspree/Netlify) or a mail handler.
-- Photography is thin: `Assets/founder.jpg` (portrait of Mr. Vanjani) and
-  `Assets/team-meeting.jpg` (team at the Gurgaon office) are the only two, and both
-  were recovered from the design PDF in `Adya/`. The team shot is low resolution
-  (784px) and should not be used larger than roughly 840px wide. Better originals
-  from the client would be worth asking for.
+- Photography: `Assets/founder.jpg` (portrait of Mr. Vanjani) and
+  `Assets/team-meeting.jpg` (team at the Gurgaon office) have been updated with
+  the high-resolution master photography from the client's corporate shoot. Full originals
+  and additional team, workspace, and leadership shots are archived in `new assets/`
+  and organized in `Assets/photos/`.
 - That same PDF holds three generic stock photos (a consultation with a gavel, a
   boardroom presentation, a posed pair). They are unused on purpose — their licence
   is unknown, since they came from a designer's mockup. Confirm rights before using.
