@@ -36,7 +36,7 @@ truth is `Adya/What We Do.docx` and `Adya/Register office & Corporate.docx`.
 
 Key facts used across the site (do not invent alternatives):
 
-- Registered office: 724/814, Galleria Tower, Phase-IV, DLF City, Gurgaon, Haryana 122002
+- Registered office: 724-818, Galleria Tower, Phase-IV, DLF City, Gurugram, Haryana 122002
 - Corporate office: Plot 5/7, Dharuhera Industrial Area, Rewari, Haryana 123106
   (entity: SPBCG Product & Services (OPC) Pvt. Ltd., site udyoghrsolutions.in)
 - GST 06ABHCS4149M1ZW · both offices open 9 hours daily
@@ -47,8 +47,8 @@ Key facts used across the site (do not invent alternatives):
   and Director across India, the UK and Singapore
 - 21 service lines: 12 HR & business, 6 management consulting, 9 corporate
   services (the docx files list these verbatim)
-- Client logos live in `Assets/logos/` (47 files, kebab-case slugs). Sources are the
-  originals in `Adya/pics/`. The homepage marquee shows a curated 24; the About page
+- Client logos live in `Assets/logos/` (48 files, kebab-case slugs). Sources are the
+  originals in `Adya/pics/`. The homepage marquee shows a curated 25; the About page
   carries the full roster grouped by sector. TATA BlueScope Steel is named in older
   copy but has no logo file, so it is not currently shown.
 
@@ -114,7 +114,7 @@ Adding a new mode-aware element: give it `.swap` with the three children, or use
 - **Forms do nothing.** `contact.html` has no backend — submissions are discarded.
   Needs a form service (Formspree/Netlify) or a mail handler.
 - Photography: `Assets/founder.jpg` (portrait of Mr. Vanjani) and
-  `Assets/team-meeting.jpg` (team at the Gurgaon office) have been updated with
+  `Assets/team-meeting.jpg` (team at the Gurugram office) have been updated with
   the high-resolution master photography from the client's corporate shoot. Full originals
   and additional team, workspace, and leadership shots are archived in `new assets/`
   and organized in `Assets/photos/`.
