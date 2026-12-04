@@ -585,6 +585,10 @@ body[data-mode="candidate"] .swap > .swap-candidate { opacity: 1; transform: non
 .photo-figure { margin: 0; }
 .photo-figure img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); }
 .photo-figure figcaption { margin-top: 13px; font-size: .86rem; color: var(--ink-3); line-height: 1.55; }
+.photo-figure--wide { margin-top: 56px; }
+.photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 28px; }
+.photo-pair img { aspect-ratio: 3 / 2; object-fit: cover; }
+@media (max-width: 560px) { .photo-pair { grid-template-columns: 1fr; } .photo-figure--wide { margin-top: 40px; } }
 .portrait__initials { font-family: var(--display); font-size: 3.4rem; color: var(--ink); position: relative; z-index: 1; }
 .portrait__name { font-weight: 600; position: relative; z-index: 1; }
 .portrait__role { font-size: .85rem; color: var(--ink-3); position: relative; z-index: 1; }

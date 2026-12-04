@@ -116,8 +116,11 @@ Adding a new mode-aware element: give it `.swap` with the three children, or use
 - Photography: `Assets/founder.jpg` (portrait of Mr. Vanjani) and
   `Assets/team-meeting.jpg` (team at the Gurugram office) have been updated with
   the high-resolution master photography from the client's corporate shoot. Full originals
-  and additional team, workspace, and leadership shots are archived in `new assets/`
-  and organized in `Assets/photos/`.
+  are archived in `new assets/` and organized in `Assets/photos/`. Web copies in use
+  (1536x1024 JPEG, q80): `office-workspace.jpg` (home, How we work), `team-group.jpg`
+  (home, Two offices one team), `founder-studio-navy.jpg` (home founder block),
+  `leadership-cabin.jpg` + `office-desks.jpg` (About, `.photo-pair` under the team photo).
+  `founder-studio-pinstripe.jpg` is prepared but not yet placed.
 - That same PDF holds three generic stock photos (a consultation with a gavel, a
   boardroom presentation, a posed pair). They are unused on purpose — their licence
   is unknown, since they came from a designer's mockup. Confirm rights before using.
