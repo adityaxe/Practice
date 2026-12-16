@@ -40,7 +40,7 @@ Key facts used across the site (do not invent alternatives):
 - Corporate office: Plot 5/7, Dharuhera Industrial Area, Rewari, Haryana 123106
   (entity: SPBCG Product & Services (OPC) Pvt. Ltd., site udyoghrsolutions.in)
 - GST 06ABHCS4149M1ZW · both offices open 9 hours daily
-- Email mdvanjani@udyogservice.in · phones +91-124 475 559, +91 98100 57943,
+- Email mdvanjani@synergyplusgroup.com, hr@synergyplusgroup.com · phones +91-124 475 559, +91 98100 57943,
   +91-1274 294 979, +91 96505 60013
 - Founder: Mr. Vanjani — SRCC alumnus, Chartered Accountant (ICAI) and Company
   Secretary (ICSI) since 1977–78; former Secretary cum Financial Controller, CEO

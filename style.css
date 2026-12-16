@@ -798,6 +798,7 @@ form.is-active { display: block; animation: fade-up .45s var(--ease); }
 }
 
 @media (max-width: 560px) {
+    .nav__logo img, .nav.is-stuck .nav__logo img { height: 36px; }
     .steps { grid-template-columns: 1fr; }
     .trust-strip { gap: 14px; flex-direction: column; }
     .pull-quote { font-size: 1.3rem; padding-left: 20px; }
