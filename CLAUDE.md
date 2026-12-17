@@ -36,7 +36,7 @@ truth is `Adya/What We Do.docx` and `Adya/Register office & Corporate.docx`.
 
 Key facts used across the site (do not invent alternatives):
 
-- Registered office: 724-818, Galleria Tower, Phase-IV, DLF City, Gurugram, Haryana 122002
+- Registered office: 724/814, Galleria Tower, Phase-IV, DLF City, Gurugram, Haryana 122002
 - Corporate office: Plot 5/7, Dharuhera Industrial Area, Rewari, Haryana 123106
   (entity: SPBCG Product & Services (OPC) Pvt. Ltd., site udyoghrsolutions.in)
 - GST 06ABHCS4149M1ZW · both offices open 9 hours daily
